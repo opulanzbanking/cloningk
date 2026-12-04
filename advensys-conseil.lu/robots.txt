@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /wp-admin/
+Disallow: /_backup_original.zip
+
+Sitemap: https://advensys-conseil.lu/sitemap.xml

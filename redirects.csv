@@ -1,0 +1,118 @@
+old_url,new_url,status_code,reason
+/2051-2/,/,301,Mirrored WordPress 404 page (draft test page)
+/about/www.made-in-luxembourg.html,/about/,301,Mirrored 404 from external link missing https://
+/blog/business/portage-salarial-luxembourg-une-solution-optimale/,/category/blog/business/,301,Mirrored WordPress 404 page (deleted blog post)
+/category/blog/business/page/1/,/category/blog/business/,301,HTTrack meta-refresh redirect stub
+/category/blog/page/1/,/category/blog/,301,HTTrack meta-refresh redirect stub
+/category/fund/,/category/blog/,301,Empty archive page (Nothing Found)
+/en/2051-2/,/en/,301,Mirrored WordPress 404 page (draft test page)
+/en/about/www.made-in-luxembourg.html,/en/about/,301,Mirrored 404 from external link missing https://
+/en/category/,/en/category/blog/,301,HTTrack meta-refresh redirect stub
+/en/category/blog/business/page/1/,/en/category/blog/business/,301,HTTrack meta-refresh redirect stub
+/en/category/blog/fund/,/en/category/blog/,301,Empty archive page (Nothing Found)
+/en/category/blog/page/1/,/en/category/blog/,301,HTTrack meta-refresh redirect stub
+/en/category/fund/,/en/category/blog/,301,Empty archive page (Nothing Found)
+/en/index0d0b.html,/en/about/,301,HTTrack hashed query-string stub
+/en/index0d4d.html,/en/blog/statistics-business-coaching-9-reasons/,301,HTTrack hashed query-string stub
+/en/index0f21.html,/en/blog/business/les-meilleurs-secteurs-pour-creer-une-entreprise-au-luxembourg/,301,HTTrack hashed query-string stub
+/en/index192b.html,/en/blog/5-conseils-pour-choisir-le-cabinet-comptable-parfait-pour-vous/,301,HTTrack hashed query-string stub
+/en/index195c.html,/en/blog/how-to-become-entrepreneur/,301,HTTrack hashed query-string stub
+/en/index1ab1.html,/en/blog/how-to-improve-your-management-skills/,301,HTTrack hashed query-string stub
+/en/index204c.html,/en/blog/accounting-internal-or-accounting-external/,301,HTTrack hashed query-string stub
+/en/index225d.html,/en/blog/les-avantages-de-la-comptabilite-informatisee/,301,HTTrack hashed query-string stub
+/en/index2b19.html,/en/blog/steps-for-setting-up-a-company-in-luxembourg/,301,HTTrack hashed query-string stub
+/en/index2cfd.html,/en/blog/business-coaching-introduction-and-qa/,301,HTTrack hashed query-string stub
+/en/index342f.html,/en/blog/luxembourg-tax-return-for-individuals-list-of-documents/,301,HTTrack hashed query-string stub
+/en/index36f4.html,/en/blog/business-coaching-introduction-and-qa/,301,HTTrack hashed query-string stub
+/en/index3ba0.html,/en/contact/,301,HTTrack hashed query-string stub
+/en/index3dc6.html,/en/main-page/services/accounting/,301,HTTrack hashed query-string stub
+/en/index4aeb.html,/en/blog/successful-new-product/,301,HTTrack hashed query-string stub
+/en/index5b4f.html,/en/blog/business/the-advantages-and-disadvantages-of-incorporating-in-luxembourg/,301,HTTrack hashed query-string stub
+/en/index5bfe.html,/en/blog/my-passion-is-accounting-andreia-dias/,301,HTTrack hashed query-string stub
+/en/index5dc0.html,/en/blog/business/the-advantages-and-disadvantages-of-incorporating-in-luxembourg/,301,HTTrack hashed query-string stub
+/en/index65c8.html,/en/blog/advantages-of-setting-up-your-company-in-luxembourg/,301,HTTrack hashed query-string stub
+/en/index66ff.html,/en/blog/5-conseils-pour-choisir-le-cabinet-comptable-parfait-pour-vous/,301,HTTrack hashed query-string stub
+/en/index77fa.html,/en/blog/statistics-business-coaching-9-reasons/,301,HTTrack hashed query-string stub
+/en/index821a.html,/en/blog/les-avantages-de-la-comptabilite-informatisee/,301,HTTrack hashed query-string stub
+/en/index88a0.html,/en/main-page/services/coaching/,301,HTTrack hashed query-string stub
+/en/index8c34.html,/en/main-page/services/,301,HTTrack hashed query-string stub
+/en/index8fe5.html,/en/blog/my-passion-is-accounting-and-tax-returns-miodrag-milic/,301,HTTrack hashed query-string stub
+/en/index91b5.html,/en/blog/successful-new-product/,301,HTTrack hashed query-string stub
+/en/index99ea.html,/en/blog/my-passion-is-accounting-andreia-dias/,301,HTTrack hashed query-string stub
+/en/index9fa1.html,/en/main-page/services/for-companies/,301,HTTrack hashed query-string stub
+/en/indexa693.html,/en/blog/business/les-meilleurs-secteurs-pour-creer-une-entreprise-au-luxembourg/,301,HTTrack hashed query-string stub
+/en/indexa7f4.html,/en/blog/what-are-the-5-ps-of-marketing/,301,HTTrack hashed query-string stub
+/en/indexa8b8.html,/en/main-page/services/tax-advice/,301,HTTrack hashed query-string stub
+/en/indexac83.html,/en/blog/why-luxembourg-is-your-payment-hub-in-the-eu/,301,HTTrack hashed query-string stub
+/en/indexae74.html,/en/blog/revealed-the-top-100-places-to-start-a-business-outside-of-london-2/,301,HTTrack hashed query-string stub
+/en/indexb715.html,/en/blog/how-to-become-entrepreneur/,301,HTTrack hashed query-string stub
+/en/indexbdfb.html,/en/blog/accounting-internal-or-accounting-external/,301,HTTrack hashed query-string stub
+/en/indexc3af.html,/en/blog/luxembourg-tax-return-for-individuals-list-of-documents/,301,HTTrack hashed query-string stub
+/en/indexd06c.html,/en/main-page/services/for-private-people-luxembourg/,301,HTTrack hashed query-string stub
+/en/indexd146.html,/en/blog/revealed-the-top-100-places-to-start-a-business-outside-of-london-2/,301,HTTrack hashed query-string stub
+/en/indexd632.html,/en/blog/luxembourg-tax-return-for-individuals-deduction/,301,HTTrack hashed query-string stub
+/en/indexd6bf.html,/en/blog/how-to-improve-your-management-skills/,301,HTTrack hashed query-string stub
+/en/indexe693.html,/en/blog/what-are-the-5-ps-of-marketing/,301,HTTrack hashed query-string stub
+/en/indexe727.html,/en/blog/advantages-of-setting-up-your-company-in-luxembourg/,301,HTTrack hashed query-string stub
+/en/indexe96f.html,/en/blog/why-luxembourg-is-your-payment-hub-in-the-eu/,301,HTTrack hashed query-string stub
+/en/indexefbf.html,/en/blog/luxembourg-tax-return-for-individuals-deduction/,301,HTTrack hashed query-string stub
+/en/indexf983.html,/en/blog/my-passion-is-accounting-and-tax-returns-miodrag-milic/,301,HTTrack hashed query-string stub
+/en/indexff9a.html,/en/blog/steps-for-setting-up-a-company-in-luxembourg/,301,HTTrack hashed query-string stub
+/en/main-page/services/for-fund/,/en/main-page/services/for-companies/,301,Mirrored WordPress 404 page (missing EN service page)
+/en/tag/,/en/category/blog/,301,HTTrack meta-refresh redirect stub
+/fr/,/,301,Mirrored WordPress 404 page (/fr/ duplicate root)
+/fr/about/,/about/,301,HTTrack meta-refresh redirect stub
+/fr/category/blog/,/category/blog/,301,Mirrored WordPress 404 page (/fr/ duplicate blog)
+/fr/main-page/services/accounting/,/main-page/services/accounting/,301,HTTrack meta-refresh redirect stub
+/fr/main-page/services/coaching/,/main-page/services/coaching/,301,HTTrack meta-refresh redirect stub
+/fr/main-page/services/for-companies/,/main-page/services/for-companies/,301,HTTrack meta-refresh redirect stub
+/fr/main-page/services/for-fund/,/main-page/services/for-companies/,301,Mirrored WordPress 404 page (/fr/ missing service page)
+/fr/main-page/services/for-private-people-luxembourg/,/main-page/services/for-private-people-luxembourg/,301,HTTrack meta-refresh redirect stub
+/fr/main-page/services/tax-advice/,/main-page/services/tax-advice/,301,HTTrack meta-refresh redirect stub
+/index0d0b.html,/about/,301,HTTrack hashed query-string stub
+/index0d4d.html,/blog/statistics-business-coaching-9-reasons/,301,HTTrack hashed query-string stub
+/index0f21.html,/blog/business/les-meilleurs-secteurs-pour-creer-une-entreprise-au-luxembourg/,301,HTTrack hashed query-string stub
+/index192b.html,/blog/5-conseils-pour-choisir-le-cabinet-comptable-parfait-pour-vous/,301,HTTrack hashed query-string stub
+/index195c.html,/blog/how-to-become-entrepreneur/,301,HTTrack hashed query-string stub
+/index1ab1.html,/blog/how-to-improve-your-management-skills/,301,HTTrack hashed query-string stub
+/index204c.html,/blog/accounting-internal-or-accounting-external/,301,HTTrack hashed query-string stub
+/index225d.html,/blog/les-avantages-de-la-comptabilite-informatisee/,301,HTTrack hashed query-string stub
+/index2b19.html,/blog/steps-for-setting-up-a-company-in-luxembourg/,301,HTTrack hashed query-string stub
+/index2cfd.html,/blog/business-coaching-introduction-and-qa/,301,HTTrack hashed query-string stub
+/index342f.html,/blog/luxembourg-tax-return-for-individuals-list-of-documents/,301,HTTrack hashed query-string stub
+/index36f4.html,/blog/business-coaching-introduction-and-qa/,301,HTTrack hashed query-string stub
+/index3ba0.html,/contact/,301,HTTrack hashed query-string stub
+/index3dc6.html,/main-page/services/accounting/,301,HTTrack hashed query-string stub
+/index4aeb.html,/blog/successful-new-product/,301,HTTrack hashed query-string stub
+/index5b4f.html,/blog/business/the-advantages-and-disadvantages-of-incorporating-in-luxembourg/,301,HTTrack hashed query-string stub
+/index5bfe.html,/blog/my-passion-is-accounting-andreia-dias/,301,HTTrack hashed query-string stub
+/index5dc0.html,/blog/business/the-advantages-and-disadvantages-of-incorporating-in-luxembourg/,301,HTTrack hashed query-string stub
+/index65c8.html,/blog/advantages-of-setting-up-your-company-in-luxembourg/,301,HTTrack hashed query-string stub
+/index66ff.html,/blog/5-conseils-pour-choisir-le-cabinet-comptable-parfait-pour-vous/,301,HTTrack hashed query-string stub
+/index77fa.html,/blog/statistics-business-coaching-9-reasons/,301,HTTrack hashed query-string stub
+/index821a.html,/blog/les-avantages-de-la-comptabilite-informatisee/,301,HTTrack hashed query-string stub
+/index88a0.html,/main-page/services/coaching/,301,HTTrack hashed query-string stub
+/index8c34.html,/main-page/services/,301,HTTrack hashed query-string stub
+/index8fe5.html,/blog/my-passion-is-accounting-and-tax-returns-miodrag-milic/,301,HTTrack hashed query-string stub
+/index91b5.html,/blog/successful-new-product/,301,HTTrack hashed query-string stub
+/index99ea.html,/blog/my-passion-is-accounting-andreia-dias/,301,HTTrack hashed query-string stub
+/index9fa1.html,/main-page/services/for-companies/,301,HTTrack hashed query-string stub
+/indexa693.html,/blog/business/les-meilleurs-secteurs-pour-creer-une-entreprise-au-luxembourg/,301,HTTrack hashed query-string stub
+/indexa7f4.html,/blog/what-are-the-5-ps-of-marketing/,301,HTTrack hashed query-string stub
+/indexa8b8.html,/main-page/services/tax-advice/,301,HTTrack hashed query-string stub
+/indexac83.html,/blog/why-luxembourg-is-your-payment-hub-in-the-eu/,301,HTTrack hashed query-string stub
+/indexae74.html,/blog/revealed-the-top-100-places-to-start-a-business-outside-of-london-2/,301,HTTrack hashed query-string stub
+/indexb715.html,/blog/how-to-become-entrepreneur/,301,HTTrack hashed query-string stub
+/indexbdfb.html,/blog/accounting-internal-or-accounting-external/,301,HTTrack hashed query-string stub
+/indexc3af.html,/blog/luxembourg-tax-return-for-individuals-list-of-documents/,301,HTTrack hashed query-string stub
+/indexd06c.html,/main-page/services/for-private-people-luxembourg/,301,HTTrack hashed query-string stub
+/indexd146.html,/blog/revealed-the-top-100-places-to-start-a-business-outside-of-london-2/,301,HTTrack hashed query-string stub
+/indexd632.html,/blog/luxembourg-tax-return-for-individuals-deduction/,301,HTTrack hashed query-string stub
+/indexd6bf.html,/blog/how-to-improve-your-management-skills/,301,HTTrack hashed query-string stub
+/indexe693.html,/blog/what-are-the-5-ps-of-marketing/,301,HTTrack hashed query-string stub
+/indexe727.html,/blog/advantages-of-setting-up-your-company-in-luxembourg/,301,HTTrack hashed query-string stub
+/indexe96f.html,/blog/why-luxembourg-is-your-payment-hub-in-the-eu/,301,HTTrack hashed query-string stub
+/indexefbf.html,/blog/luxembourg-tax-return-for-individuals-deduction/,301,HTTrack hashed query-string stub
+/indexf983.html,/blog/my-passion-is-accounting-and-tax-returns-miodrag-milic/,301,HTTrack hashed query-string stub
+/indexff9a.html,/blog/steps-for-setting-up-a-company-in-luxembourg/,301,HTTrack hashed query-string stub
+/main-page/services/for-fund/,/main-page/services/for-companies/,301,Mirrored WordPress 404 page (missing service page)
