@@ -654,3 +654,5 @@ Total unique asset paths not downloaded by HTTrack: **63** (kept pointing to `ht
 |---|---|---|
 | `advensys-conseil.lu/tag/blog/index.html` | Changed `og:type` to `website` and removed `BlogPosting` from JSON-LD | Tag archive page is not a blog article |
 | `advensys-conseil.lu/en/tag/blog/index.html` | Changed `og:type` to `website` and removed `BlogPosting` from JSON-LD | Tag archive page is not a blog article |
+
+- Synced `Organization.logo` `ImageObject` dimensions from `527x225` to `1024x1024` across `105` HTML files to match actual `logo.png` dimensions.
