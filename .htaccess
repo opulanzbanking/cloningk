@@ -18,6 +18,10 @@ ErrorDocument 404 /404.html
   RewriteCond %{THE_REQUEST} \s/+((?:.+/)?)index\.html[\s?]
   RewriteRule ^(.*)index\.html$ https://advensys-conseil.lu/%1 [R=301,L]
 
+  # 2b. Redirect legacy /advensys-conseil.lu/ subfolder requests to root
+  RewriteRule ^advensys-conseil\.lu/?$ / [R=301,L]
+  RewriteRule ^advensys-conseil\.lu/(.*)$ /$1 [R=301,L]
+
   # 3. Legacy WordPress query-string redirects (?p= / ?post_type=post&p=)
   RewriteCond %{QUERY_STRING} ^p=1458$
   RewriteRule ^$ /blog/5-conseils-pour-choisir-le-cabinet-comptable-parfait-pour-vous/? [R=301,L]

@@ -656,3 +656,12 @@ Total unique asset paths not downloaded by HTTrack: **63** (kept pointing to `ht
 | `advensys-conseil.lu/en/tag/blog/index.html` | Changed `og:type` to `website` and removed `BlogPosting` from JSON-LD | Tag archive page is not a blog article |
 
 - Synced `Organization.logo` `ImageObject` dimensions from `527x225` to `1024x1024` across `105` HTML files to match actual `logo.png` dimensions.
+
+## Directory Flatten (Subfolder to Root)
+
+| File | What Changed | Why |
+|---|---|---|
+| `advensys-conseil.lu/*` -> `/` | Moved all `14` top-level site files/folders to repository root and removed `advensys-conseil.lu/` and the old root `index.html` meta-refresh stub | Serve homepage directly at root (`/index.html`) instead of `/advensys-conseil.lu/index.html` |
+| `.nojekyll` | Added empty `.nojekyll` marker file | Prevent GitHub Pages Jekyll from skipping/rewriting static folders |
+| `.gitignore` | Ignored `_backup_original.zip` | Keep 14 MB backup archive local and out of GitHub Pages |
+| `.htaccess`, `nginx.conf`, `redirects.csv` | Added `/advensys-conseil.lu/* -> /*` 301 redirect | Preserve SEO equity if the old subfolder path was crawled |
