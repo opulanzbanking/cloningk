@@ -665,3 +665,59 @@ Total unique asset paths not downloaded by HTTrack: **63** (kept pointing to `ht
 | `.nojekyll` | Added empty `.nojekyll` marker file | Prevent GitHub Pages Jekyll from skipping/rewriting static folders |
 | `.gitignore` | Ignored `_backup_original.zip` | Keep 14 MB backup archive local and out of GitHub Pages |
 | `.htaccess`, `nginx.conf`, `redirects.csv` | Added `/advensys-conseil.lu/* -> /*` 301 redirect | Preserve SEO equity if the old subfolder path was crawled |
+
+## Mobile & Responsive Optimization
+
+| File | What Changed | Why |
+|---|---|---|
+| `wp-content/cache/wpfc-minified/9iiasxt9/60492.css` | Added comprehensive responsive layout, header/drawer, fluid image, slider, form, and footer overrides for 320px–1920px | Fix mobile/tablet overflow, overlapping fixed header, clipped heroes, and touch targets |
+| `wp-content/cache/wpfc-minified/2fqekpdt/60492.js` | Cleared inline nav display on desktop resize (>990px), added aria-expanded & keyboard support to .menu-btn | Prevent desktop nav from staying hidden after mobile menu toggle |
+| `wp-content/cache/wpfc-minified/77x30pdw/604md.js` | Cleared inline nav display on desktop resize (>990px), added aria-expanded & keyboard support to .menu-btn | Prevent desktop nav from staying hidden after mobile menu toggle |
+| `blog/5-conseils-pour-choisir-le-cabinet-comptable-parfait-pour-vous/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `blog/accounting-internal-or-accounting-external/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `blog/advantages-of-setting-up-your-company-in-luxembourg/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `blog/business/les-meilleurs-secteurs-pour-creer-une-entreprise-au-luxembourg/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `blog/business/the-advantages-and-disadvantages-of-incorporating-in-luxembourg/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `blog/business-coaching-introduction-and-qa/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `blog/how-to-become-entrepreneur/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `blog/how-to-improve-your-management-skills/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `blog/les-avantages-de-la-comptabilite-informatisee/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `blog/luxembourg-tax-return-for-individuals-deduction/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `blog/luxembourg-tax-return-for-individuals-list-of-documents/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `blog/my-passion-is-accounting-and-tax-returns-miodrag-milic/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `blog/my-passion-is-accounting-andreia-dias/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `blog/revealed-the-top-100-places-to-start-a-business-outside-of-london-2/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `blog/statistics-business-coaching-9-reasons/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `blog/steps-for-setting-up-a-company-in-luxembourg/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `blog/successful-new-product/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `blog/what-are-the-5-ps-of-marketing/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `blog/why-luxembourg-is-your-payment-hub-in-the-eu/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `category/blog/accounting/index.html` | Fixed .blog-hero fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
+| `category/blog/business/index.html` | Fixed .blog-hero fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
+| `category/blog/coaching/index.html` | Fixed .blog-hero fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
+| `category/blog/fund/index.html` | Fixed .blog-hero fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
+| `category/blog/index.html` | Fixed .blog-hero fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
+| `category/blog/page/2/index.html` | Fixed .blog-hero fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
+| `category/blog/page/3/index.html` | Fixed .blog-hero fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
+| `category/blog/page/4/index.html` | Fixed .blog-hero fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
+| `category/blog/taxes/index.html` | Fixed .blog-hero fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
+| `en/blog/5-conseils-pour-choisir-le-cabinet-comptable-parfait-pour-vous/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `en/blog/accounting-internal-or-accounting-external/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `en/blog/advantages-of-setting-up-your-company-in-luxembourg/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `en/blog/business/les-meilleurs-secteurs-pour-creer-une-entreprise-au-luxembourg/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `en/blog/business/the-advantages-and-disadvantages-of-incorporating-in-luxembourg/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `en/blog/business-coaching-introduction-and-qa/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `en/blog/how-to-become-entrepreneur/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `en/blog/how-to-improve-your-management-skills/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `en/blog/les-avantages-de-la-comptabilite-informatisee/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `en/blog/luxembourg-tax-return-for-individuals-deduction/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `en/blog/luxembourg-tax-return-for-individuals-list-of-documents/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `en/blog/my-passion-is-accounting-and-tax-returns-miodrag-milic/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `en/blog/my-passion-is-accounting-andreia-dias/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `en/blog/revealed-the-top-100-places-to-start-a-business-outside-of-london-2/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `en/blog/statistics-business-coaching-9-reasons/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `en/blog/steps-for-setting-up-a-company-in-luxembourg/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `en/blog/successful-new-product/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `en/blog/what-are-the-5-ps-of-marketing/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `en/blog/why-luxembourg-is-your-payment-hub-in-the-eu/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
+| `en/category/blog/index.html` | Fixed .blog-hero fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |

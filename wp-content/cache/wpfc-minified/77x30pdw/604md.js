@@ -226,4 +226,4 @@ element.tabIndex=-1;
 }
 element.focus();
 }}, false);
-}})();
+}})();;$(window).on("resize",function(){if(window.innerWidth>990){$("header nav").css("display","");$(".menu-btn").attr("aria-expanded","false");}});$(".menu-btn").attr({"role":"button","tabindex":"0","aria-label":"Menu","aria-expanded":"false"}).on("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();$(this).click();}}).on("click",function(){var exp=$(this).attr("aria-expanded")==="true";$(this).attr("aria-expanded",String(!exp));});$("header nav a").on("click",function(){if(window.innerWidth<=990&&!$(this).parent().hasClass("menu-item-has-children")){$("header nav").slideUp(150);$(".menu-btn").attr("aria-expanded","false");}});

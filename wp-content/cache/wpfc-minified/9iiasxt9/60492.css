@@ -2284,3 +2284,576 @@ left: auto;
 box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
 background: linear-gradient(162.65deg, #FFC200 20%, #FF785E 80%);
 }
+
+/* === RESPONSIVE AUDIT & OPTIMIZATION PATCH === */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+img, svg, iframe, video {
+  max-width: 100%;
+}
+img[width][height] {
+  height: auto;
+}
+
+/* Preserve aspect ratios on fixed-height brand & UI icons */
+.menu-btn {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 8px 10px 8px 0;
+  justify-content: flex-start;
+}
+.menu-btn img {
+  height: 23px;
+  width: auto !important;
+  max-width: 28px;
+  display: block;
+}
+.logo-box img {
+  width: auto !important;
+  object-fit: contain;
+}
+.footer-box-info .logo-footer {
+  width: auto !important;
+  height: 55px;
+  object-fit: contain;
+}
+.blog-card-image img {
+  width: 100%;
+  height: 100% !important;
+  object-fit: cover;
+}
+.blog-box .blog-img,
+.blog-box img.attachment-post-thumbnail {
+  width: 100%;
+  height: auto !important;
+}
+.child_of_type img,
+.blog_navigation_main > a > img {
+  width: auto !important;
+  height: 23px;
+}
+.position-box img {
+  height: 170px !important;
+  width: 100%;
+  object-fit: cover;
+}
+
+/* Prevent decorative background divs from expanding scrollWidth */
+.bg-for-fund, .bg-about, .bg-acc, .bg-companies, .bg-coach, .bg-contacts-box {
+  max-width: 100%;
+  overflow: hidden;
+}
+
+/* Accessible touch targets & readable micro-text */
+.container-lang li a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 4px 6px;
+}
+.service-box .service-text {
+  font-size: 0.85rem;
+  line-height: 1.35;
+}
+
+/* Speed up hero entrance so mobile/desktop LCP text renders promptly */
+.main-screen-box.show-els {
+  animation-duration: 0.55s;
+}
+
+/* Always show desktop nav above 990px even after mobile slideToggle */
+@media (min-width: 991px) {
+  header nav {
+    display: flex !important;
+  }
+}
+
+/* Laptop & small desktop (991px - 1440px) */
+@media (max-width: 1440px) {
+  header {
+    width: 100%;
+    padding: 0 35px;
+  }
+}
+@media (max-width: 1280px) {
+  header {
+    width: 100%;
+    padding: 0 30px;
+  }
+  .main-screen-box,
+  .about-main .about-main-box .about-main-text,
+  .services-main .services-main-box .services-main-text,
+  .about-conseil,
+  .accounting-banner {
+    max-width: min(700px, calc(100% - 210px));
+  }
+  .team-container {
+    width: 100%;
+    max-width: 960px;
+  }
+}
+
+/* Tablet & below (<= 1024px) */
+@media (max-width: 1024px) {
+  .main-screen,
+  .about-main,
+  .contact-main,
+  .services-main,
+  .advice-screen,
+  .for-companiens-screen,
+  .accounting-screen,
+  .blog-screen {
+    height: auto;
+    min-height: 540px;
+    padding-top: 165px;
+    padding-bottom: 50px;
+  }
+  .about-main .about-main-box,
+  .accounting-banner,
+  .main-screen-tax-wrap,
+  .about-conseil {
+    margin-top: 0;
+    top: 0;
+  }
+  .blog_navigation_main {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .blog_navigation_main .child_of_type {
+    margin: 0;
+  }
+}
+
+/* Tablet & Mobile Fixed Header / Drawer (<= 990px) */
+@media (max-width: 990px) {
+  header {
+    left: 0;
+    right: 0;
+    top: 0;
+    width: 100%;
+    padding: 4px 20px 8px;
+  }
+  header nav {
+    width: 100%;
+    max-height: calc(100vh - 110px);
+    overflow-y: auto;
+    align-items: flex-start;
+    padding: 10px 0 16px;
+    border-top: 1px solid #e8ecf4;
+  }
+  header nav > ul {
+    width: 100%;
+    margin: 0;
+  }
+  header nav li,
+  header nav li:last-child {
+    line-height: 1.4;
+    margin-bottom: 4px;
+    padding-bottom: 0;
+    width: 100%;
+  }
+  header nav a,
+  nav > ul > li > a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 8px 4px;
+    margin-bottom: 0;
+    font: 500 1rem/1.35 'Barlow', sans-serif;
+  }
+  header nav .sub-menu {
+    display: block !important;
+    width: 100%;
+    position: static;
+    text-align: left;
+    padding: 0 0 4px 16px;
+  }
+  header nav .sub-menu li,
+  header nav .sub-menu li:last-child {
+    margin: 0;
+    list-style: none;
+  }
+  header nav ul.sub-menu a {
+    min-height: 40px;
+    padding: 6px 4px;
+    margin-bottom: 0;
+    font-size: 0.95rem;
+  }
+
+  /* Hero clearance under fixed mobile header */
+  .main-screen,
+  .about-main,
+  .contact-main,
+  .services-main,
+  .advice-screen,
+  .for-companiens-screen,
+  .accounting-screen,
+  .blog-screen {
+    height: auto !important;
+    min-height: 70vh;
+    padding-top: 132px !important;
+    padding-bottom: 48px !important;
+    overflow: visible;
+  }
+  .main-screen-box,
+  .about-main .about-main-box .about-main-text,
+  .services-main .services-main-box .services-main-text,
+  .about-conseil,
+  .accounting-banner {
+    max-width: 100%;
+  }
+  .main-screen-tax-wrap {
+    margin-top: 0 !important;
+  }
+  .conseil-help {
+    right: 0;
+    bottom: 0;
+    max-width: 100%;
+    margin-top: 24px;
+  }
+
+  /* About page fluid sizing */
+  .printing .newspaper-block {
+    width: 100%;
+    max-width: 423px;
+  }
+  .newspaper-slider .newspaper-slide {
+    width: 100% !important;
+    height: auto !important;
+  }
+  .newspaper-slider .newspaper-slide img {
+    width: 100%;
+    height: auto;
+  }
+  .quote .quote-founder {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    margin: 24px auto 0;
+  }
+  .madein-block {
+    padding-bottom: 70px;
+    margin-bottom: 0;
+    width: 100%;
+  }
+  .madein-block .logo-madein {
+    height: auto;
+    flex-shrink: 0;
+  }
+  .team-container {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto 40px;
+  }
+  .team-container .team-item {
+    left: 0 !important;
+    top: 0 !important;
+    right: auto !important;
+    bottom: auto !important;
+    width: 100%;
+    max-width: 220px;
+    margin: 0 auto 24px !important;
+  }
+  .team-container .team-item .team-item-post {
+    width: auto;
+    max-width: 100%;
+  }
+
+  /* Coaching & Services fluid blocks */
+  .excellence .container .help-block p,
+  .excellence .container .needed-block,
+  .consultation-block .consultation-text,
+  .coach-top .coach-info,
+  .coach-bottom .achievements-text,
+  .seminar .seminar-text,
+  .slider-block,
+  .bestseller-box-wrap .bestseller-box-sm {
+    width: 100%;
+    max-width: 100%;
+  }
+  .slider-block {
+    right: 0;
+    margin-top: 30px;
+  }
+  .slider-block .seminar-slider {
+    width: 100% !important;
+    max-width: 500px;
+    height: auto !important;
+    margin: 0 auto;
+  }
+  .info-program,
+  .program-wrapper,
+  .program-wrap .program-wrap-item,
+  .sole-wrapper .sole-box-xl,
+  .accounting-container .accounting-box-xl,
+  .foreign-box .foreign-box-xl,
+  .bestseller-box-xl,
+  .main-screen-tax {
+    width: 100%;
+    max-width: 430px;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+  .info-program .info-program-img {
+    width: 100%;
+    max-width: 395px;
+    height: auto;
+  }
+  .coach-bottom .achievements-img {
+    margin: 24px auto 0;
+    max-width: 100%;
+  }
+  .feedbacks-slider-block,
+  .feedbacks-slider-block .feedbacks-slider {
+    width: 100% !important;
+    max-width: 500px;
+    height: auto !important;
+  }
+  .contacts-map {
+    width: 100%;
+    max-width: 100%;
+    height: 340px;
+  }
+  .single__post .single-blog-box p,
+  .single__post .single-blog-box .post-thumbnail img {
+    max-width: 100%;
+  }
+  .single__post .single-blog-box .entry-title {
+    font-size: clamp(1.5rem, 4.5vw, 2.25rem);
+    line-height: 1.25;
+  }
+  .head-share-container .comments-title {
+    margin-left: 0;
+    margin-top: 12px;
+  }
+  .about-footer-text {
+    margin: 0 !important;
+  }
+  .footer-nav {
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    justify-content: flex-start;
+  }
+  .footer-nav .menu-item {
+    height: auto;
+  }
+}
+
+/* Large Mobile & Tablet Portrait (<= 768px) */
+@media (max-width: 768px) {
+  .list-site-links li:first-child,
+  .list-site-links li:nth-child(2),
+  .list-site-links li:nth-child(3),
+  .list-site-links li:nth-child(4),
+  .list-site-links li:last-child {
+    left: 0;
+  }
+  .services-box {
+    height: auto;
+    min-height: 290px;
+    padding: 36px 20px;
+  }
+  .slider-box-tls {
+    max-width: 100%;
+  }
+  .position-box {
+    top: 16px;
+    margin: 0 auto 24px;
+  }
+  .position-box img {
+    height: 140px !important;
+  }
+  .changes {
+    grid-template-columns: 1fr;
+    width: 100%;
+    margin-left: 0;
+  }
+  .changes-before {
+    border-right: none;
+    border-bottom: 1px solid #C4C4C4;
+  }
+  .blog_navigation_main {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .blog_navigation_main .child_of_type {
+    width: 100%;
+    min-width: 0 !important;
+    margin: 0;
+  }
+  .blog_navigation_main .child_of_type a {
+    min-height: 40px;
+    width: 100%;
+  }
+  .seo-breadcrumb {
+    font-size: 0.85rem;
+    padding: 8px 0 12px;
+  }
+}
+
+/* Mobile (<= 576px, covering 320px - 480px and 481px - 576px) */
+@media (max-width: 576px) {
+  header {
+    padding: 4px 14px 8px;
+  }
+  .logo-box {
+    max-width: 48%;
+    width: auto;
+  }
+  .logo-box img {
+    height: 40px;
+  }
+  .phone-box .phone-link {
+    font-size: 0.9rem;
+    white-space: nowrap;
+  }
+  .phone-box .phone-call {
+    font-size: 0.8rem;
+  }
+  .main-screen,
+  .about-main,
+  .contact-main,
+  .services-main,
+  .advice-screen,
+  .for-companiens-screen,
+  .accounting-screen,
+  .blog-screen {
+    padding-top: 122px !important;
+    padding-bottom: 40px !important;
+    min-height: auto;
+  }
+  .main-screen-box .main-title {
+    font-size: clamp(2rem, 9vw, 2.75rem);
+    line-height: 1.1;
+  }
+  .main-screen-box .main-subtitle {
+    font-size: clamp(1.35rem, 6vw, 1.75rem);
+    line-height: 1.2;
+  }
+  .about-wrapper .about-1,
+  .about-wrapper .about-2,
+  .about-wrapper .about-3 {
+    width: 100%;
+    max-width: 100%;
+  }
+  .printing .book {
+    max-width: 100%;
+    max-height: none;
+  }
+  .printing .book .book-overlay {
+    position: relative;
+    top: 0;
+    margin-top: -36px;
+    max-width: 100%;
+    width: 100%;
+    padding: 14px 16px;
+  }
+  .quote .quote-founder {
+    max-width: 260px;
+  }
+  .madein-block {
+    padding-bottom: 120px;
+  }
+  .madein-block .madein-info .madein-text {
+    max-width: 100%;
+  }
+  .contact-block .address-text,
+  .contact-block .phone-text {
+    margin-left: 0;
+  }
+  .contact-block .address-text .addres-info,
+  .contact-block .phone-text .phone-info {
+    margin-left: 14px;
+    word-break: break-word;
+  }
+  .contacts-form {
+    width: 100%;
+    max-width: 100%;
+    padding: 20px 16px 32px;
+  }
+  .contacts-map {
+    width: 100%;
+    height: 220px;
+  }
+  .white-popup-block {
+    max-width: calc(100vw - 24px);
+    padding: 20px 16px;
+  }
+  .offer-container .slider-text,
+  .offer-container .slider-text span {
+    text-align: center;
+  }
+  .offer-container .offer-btn {
+    margin-top: 56px;
+  }
+  .feedbacks-slider-block .numberInfoFeedback,
+  .feedbacks-slider-block .feedback-link {
+    position: static;
+    margin: 8px auto 0;
+    text-align: center;
+    justify-content: center;
+  }
+  .feedbacks-slider-block .feedbacks-slider .feedback-slide img {
+    height: auto;
+    max-height: 320px;
+    margin-bottom: 16px;
+  }
+  .testimonials .slick-prev {
+    left: 30%;
+  }
+  .testimonials .slick-next {
+    left: 58%;
+  }
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .footer-box-info,
+  .footer-nav,
+  .footer-about {
+    grid-column: 1 / -1 !important;
+    grid-row: auto !important;
+    text-align: left;
+  }
+  .footer-box-info .footer-info-text {
+    top: 0;
+    width: 100%;
+  }
+  .footer-box-info .mail {
+    white-space: normal;
+    word-break: break-word;
+  }
+  .click-top {
+    right: 8px;
+    bottom: 8px;
+    padding: 8px;
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .services-box .hide-services span {
+    right: 0;
+  }
+  .service-box .service-text {
+    font-size: 0.8125rem;
+    margin-left: 0;
+  }
+}
+
+/* Extra-small Mobile (<= 360px) */
+@media (max-width: 360px) {
+  .logo-box img {
+    height: 34px;
+  }
+  .phone-box .phone-link {
+    font-size: 0.84rem;
+  }
+  .btn-gold {
+    padding: 11px 20px;
+    font-size: 0.95rem;
+  }
+}
