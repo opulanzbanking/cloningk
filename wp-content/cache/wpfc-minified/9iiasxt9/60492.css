@@ -2343,10 +2343,21 @@ img[width][height] {
   object-fit: cover;
 }
 
-/* Prevent decorative background divs from expanding scrollWidth */
-.bg-for-fund, .bg-about, .bg-acc, .bg-companies, .bg-coach, .bg-contacts-box {
+/* Prevent decorative background divs & hero animation wrapper from expanding scrollWidth */
+.bg-for-fund, .bg-about, .bg-acc, .bg-companies, .bg-coach, .bg-contacts-box, .main-animation {
   max-width: 100%;
-  overflow: hidden;
+  overflow-x: hidden;
+}
+section.about, .testimonials {
+  overflow-x: clip;
+}
+@-webkit-keyframes show-right {
+  0% { opacity: 0; -webkit-transform: translate(24px, 0); transform: translate(24px, 0); }
+  100% { opacity: 1; -webkit-transform: translate(0, 0); transform: translate(0, 0); }
+}
+@keyframes show-right {
+  0% { opacity: 0; -webkit-transform: translate(24px, 0); transform: translate(24px, 0); }
+  100% { opacity: 1; -webkit-transform: translate(0, 0); transform: translate(0, 0); }
 }
 
 /* Accessible touch targets & readable micro-text */
@@ -2379,6 +2390,9 @@ img[width][height] {
     width: 100%;
     padding: 0 35px;
   }
+  .testimonials-box-btn {
+    left: 0;
+  }
 }
 @media (max-width: 1280px) {
   header {
@@ -2386,20 +2400,50 @@ img[width][height] {
     padding: 0 30px;
   }
   .main-screen-box,
+  .about-main-box,
+  .services-main-box,
+  .contact-main-box,
   .about-main .about-main-box .about-main-text,
   .services-main .services-main-box .services-main-text,
   .about-conseil,
   .accounting-banner {
     max-width: min(700px, calc(100% - 210px));
   }
+  .contact-email-img {
+    margin-left: 0;
+    max-width: 100%;
+  }
   .team-container {
     width: 100%;
     max-width: 960px;
   }
 }
+@media (max-width: 1200px) {
+  .about-wrapper {
+    height: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+  }
+  .about-wrapper .about-1,
+  .about-wrapper .about-2,
+  .about-wrapper .about-3 {
+    position: relative;
+    left: 0;
+    top: 0;
+    width: auto;
+  }
+}
 
 /* Tablet & below (<= 1024px) */
 @media (max-width: 1024px) {
+  .main-animation {
+    position: relative !important;
+    height: auto !important;
+    top: auto !important;
+    left: auto !important;
+    padding: 0 !important;
+  }
   .main-screen,
   .about-main,
   .contact-main,
@@ -2408,10 +2452,11 @@ img[width][height] {
   .for-companiens-screen,
   .accounting-screen,
   .blog-screen {
-    height: auto;
-    min-height: 540px;
-    padding-top: 165px;
-    padding-bottom: 50px;
+    height: auto !important;
+    min-height: 0 !important;
+    padding-top: 175px !important;
+    padding-bottom: 56px !important;
+    overflow: visible;
   }
   .about-main .about-main-box,
   .accounting-banner,
@@ -2419,6 +2464,9 @@ img[width][height] {
   .about-conseil {
     margin-top: 0;
     top: 0;
+  }
+  .poster {
+    margin-top: 24px !important;
   }
   .blog_navigation_main {
     flex-wrap: wrap;
@@ -2436,7 +2484,9 @@ img[width][height] {
     right: 0;
     top: 0;
     width: 100%;
-    padding: 4px 20px 8px;
+    max-width: 100vw;
+    overflow-x: hidden;
+    padding: 4px 16px 8px;
   }
   header nav {
     width: 100%;
@@ -2475,7 +2525,8 @@ img[width][height] {
   }
   header nav .sub-menu li,
   header nav .sub-menu li:last-child {
-    margin: 0;
+    width: auto;
+    margin: 0 0 0 18px;
     list-style: none;
   }
   header nav ul.sub-menu a {
@@ -2499,6 +2550,18 @@ img[width][height] {
     padding-top: 132px !important;
     padding-bottom: 48px !important;
     overflow: visible;
+  }
+  .main-screen-box.show-els,
+  .logo-box img.show-els,
+  nav > ul > li.anim-right {
+    animation: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+  #respond {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 20px !important;
   }
   .main-screen-box,
   .about-main .about-main-box .about-main-text,
@@ -2565,6 +2628,11 @@ img[width][height] {
   }
 
   /* Coaching & Services fluid blocks */
+  .excellence .container .help-block .excellence-img {
+    left: 0 !important;
+    width: 100%;
+    overflow: hidden;
+  }
   .excellence .container .help-block p,
   .excellence .container .needed-block,
   .consultation-block .consultation-text,
@@ -2723,8 +2791,8 @@ img[width][height] {
   .for-companiens-screen,
   .accounting-screen,
   .blog-screen {
-    padding-top: 122px !important;
-    padding-bottom: 40px !important;
+    padding-top: 155px !important;
+    padding-bottom: 44px !important;
     min-height: auto;
   }
   .main-screen-box .main-title {

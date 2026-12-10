@@ -692,15 +692,15 @@ Total unique asset paths not downloaded by HTTrack: **63** (kept pointing to `ht
 | `blog/successful-new-product/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
 | `blog/what-are-the-5-ps-of-marketing/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
 | `blog/why-luxembourg-is-your-payment-hub-in-the-eu/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
-| `category/blog/accounting/index.html` | Fixed .blog-hero fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
-| `category/blog/business/index.html` | Fixed .blog-hero fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
-| `category/blog/coaching/index.html` | Fixed .blog-hero fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
-| `category/blog/fund/index.html` | Fixed .blog-hero fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
-| `category/blog/index.html` | Fixed .blog-hero fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
-| `category/blog/page/2/index.html` | Fixed .blog-hero fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
-| `category/blog/page/3/index.html` | Fixed .blog-hero fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
-| `category/blog/page/4/index.html` | Fixed .blog-hero fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
-| `category/blog/taxes/index.html` | Fixed .blog-hero fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
+| `category/blog/accounting/index.html` | Fixed .blog-hero desktop & mobile fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
+| `category/blog/business/index.html` | Fixed .blog-hero desktop & mobile fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
+| `category/blog/coaching/index.html` | Fixed .blog-hero desktop & mobile fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
+| `category/blog/fund/index.html` | Fixed .blog-hero desktop & mobile fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
+| `category/blog/index.html` | Fixed .blog-hero desktop & mobile fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
+| `category/blog/page/2/index.html` | Fixed .blog-hero desktop & mobile fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
+| `category/blog/page/3/index.html` | Fixed .blog-hero desktop & mobile fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
+| `category/blog/page/4/index.html` | Fixed .blog-hero desktop & mobile fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
+| `category/blog/taxes/index.html` | Fixed .blog-hero desktop & mobile fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
 | `en/blog/5-conseils-pour-choisir-le-cabinet-comptable-parfait-pour-vous/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
 | `en/blog/accounting-internal-or-accounting-external/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
 | `en/blog/advantages-of-setting-up-your-company-in-luxembourg/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
@@ -720,4 +720,5 @@ Total unique asset paths not downloaded by HTTrack: **63** (kept pointing to `ht
 | `en/blog/successful-new-product/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
 | `en/blog/what-are-the-5-ps-of-marketing/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
 | `en/blog/why-luxembourg-is-your-payment-hub-in-the-eu/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
-| `en/category/blog/index.html` | Fixed .blog-hero fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
+| `en/category/blog/index.html` | Fixed .blog-hero desktop & mobile fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
+| `index.html` | Raised inline homepage article card badge/meta font sizes to 12px for readability | Fix inline responsive styles |
