@@ -722,3 +722,10 @@ Total unique asset paths not downloaded by HTTrack: **63** (kept pointing to `ht
 | `en/blog/why-luxembourg-is-your-payment-hub-in-the-eu/index.html` | Fixed broken inline @media CSS syntax and fluid #respond width | Fix inline responsive styles |
 | `en/category/blog/index.html` | Fixed .blog-hero desktop & mobile fixed-header clearance, stats wrapping, readable 12px badge, and mobile newsletter input | Fix inline responsive styles |
 | `index.html` | Raised inline homepage article card badge/meta font sizes to 12px for readability | Fix inline responsive styles |
+
+## Image Recovery & Path Localization
+
+| Scope | What Changed | Why |
+|---|---|---|
+| `wp-content/themes/konseil/assets/img/{about,contact-services,discover}/*`, `wp-content/uploads/2020/02/fb.svg` | Restored `35` missing theme/icon assets locally from archived snapshots (`2021`–`2026`) | Original `https://advensys-conseil.lu/wp-content/...` URLs return HTTP `404` and HTTrack had skipped `wpfc-lazyload-src` images |
+| `39` HTML pages | Localized `86` `<img>` `src` attributes to relative local `wp-content/` paths (mapping 3 blog thumbnails & FB icon to existing local files) and unescaped `83` double-encoded `alt` entities (`&amp;#x27;`) | Fix broken `<img>` rendering on live site without altering `<head>` SEO tags (`canonical`, `hreflang`, Open Graph, Twitter Card, JSON-LD) |
